@@ -13,7 +13,7 @@ public class Warrior extends Hero {
 
     public Warrior(String name, int strength, int armor) {
         super(name, strength);
-        this.armor = armor;
+        this.armor = Math.max(0, armor);
     }
 
     @Override

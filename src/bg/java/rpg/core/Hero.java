@@ -11,6 +11,12 @@ public abstract class Hero {
     private int level;
 
     public Hero(String name, int strength) {
+        if (name == null || name.trim().isEmpty()) {
+            throw new IllegalArgumentException("Hero name cannot be null or empty.");
+        }
+        if (strength <= 0) {
+            throw new IllegalArgumentException("Hero strength must be positive.");
+        }
         this.name = name;
         this.strength = strength;
         this.health = 100; // Базово здраве

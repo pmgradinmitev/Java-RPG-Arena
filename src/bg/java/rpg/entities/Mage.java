@@ -11,7 +11,7 @@ public class Mage extends Hero {
 
     public Mage(String name, int strength, int mana) {
         super(name, strength);
-        this.mana = mana;
+        this.mana = Math.max(0, mana);
     }
 
     @Override
